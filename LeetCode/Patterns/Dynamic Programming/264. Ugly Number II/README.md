@@ -8,8 +8,8 @@
 Hash Table, Math, Dynamic Programming, Heap (Priority Queue)
 
 ### 🚀 Performance
-- **Runtime:** N/A
-- **Memory:** N/A
+- **Runtime:** 3 ms
+- **Memory:** 43 MB
 
 ---
 
@@ -19,7 +19,7 @@ An  **ugly number**  is a positive integer whose prime factors are limited to  `
 
 Given an integer  `n` , return  *the*   `nth`   ***ugly number*** .
 
-OriginalJava **Example 1:**
+**Example 1:**
 
 ```
 Input: n = 10

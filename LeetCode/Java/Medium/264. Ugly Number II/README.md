@@ -8,8 +8,8 @@
 Hash Table, Math, Dynamic Programming, Heap (Priority Queue)
 
 ### 🚀 Performance
-- **Runtime:** N/A
-- **Memory:** N/A
+- **Runtime:** 3 ms
+- **Memory:** 43 MB
 
 ---
 
