@@ -24,7 +24,7 @@ class Solution {
 
     public int nthUglyNumber(long n, int a, int b, int c) {
         long l = 1;
-        long r = 200000000L;
+        long r = 2000000000L;
 
         while(l<r){
             long mid = l + (r - l)/2;
