@@ -8,10 +8,10 @@ class Solution {
         for(int i=1; i<n; i++){
             int nextUgly = Integer.MAX_VALUE;
             for(int j=0; j<p; j++){
-                nextUgly = Math.min(nextUgly,ugly[idx[j]] * primes[j]);
+                nextUgly = Math.min(nextUgly,(longugly[idx[j]] * primes[j]);
             }
             ugly[i] = nextUgly;
-           for(int j=0; j<p; j++){
+            for(int j=0; j<p; j++){
                 if(nextUgly==ugly[idx[j]] * primes[j]) idx[j]++;
             }
         }
