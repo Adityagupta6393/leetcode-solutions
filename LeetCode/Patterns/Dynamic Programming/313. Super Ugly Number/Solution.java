@@ -11,7 +11,7 @@ class Solution {
                 nextUgly = Math.min(nextUgly,ugly[idx[j]] * primes[j]);
             }
             ugly[i] = nextUgly;
-            for(int j=0; j<p; j++){
+           for(int j=0; j<p; j++){
                 if(nextUgly==ugly[idx[j]] * primes[j]) idx[j]++;
             }
         }
