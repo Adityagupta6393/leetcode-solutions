@@ -6,11 +6,11 @@ class Solution {
         int[] idx = new int[p];
         int uglyPrimeIdx = 0;
         for(int i=1; i<n; i++){
-            int nextUgly = Integer.MAX_VALUE;
+            long nextUgly = Integer.MAX_VALUE;
             for(int j=0; j<p; j++){
-                nextUgly = Math.min(nextUgly,(longugly[idx[j]] * primes[j]);
+                nextUgly = Math.min(nextUgly,(long)ugly[idx[j]] * primes[j]);
             }
-            ugly[i] = nextUgly;
+            ugly[i] = (int)nextUgly;
             for(int j=0; j<p; j++){
                 if(nextUgly==ugly[idx[j]] * primes[j]) idx[j]++;
             }
