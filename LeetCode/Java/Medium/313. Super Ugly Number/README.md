@@ -8,8 +8,8 @@
 Array, Math, Dynamic Programming
 
 ### 🚀 Performance
-- **Runtime:** N/A
-- **Memory:** N/A
+- **Runtime:** 42 ms
+- **Memory:** 43.5 MB
 
 ---
 
@@ -21,7 +21,7 @@ Given an integer  `n`  and an array of integers  `primes` , return  *the*   `nth
 
 The  `nth`   **super ugly number**  is  **guaranteed**  to fit in a  **32-bit**  signed integer.
 
-OriginalJava **Example 1:**
+**Example 1:**
 
 ```
 Input: n = 12, primes = [2,7,13,19]
